@@ -1,0 +1,18 @@
+SUPABASE (app-jpn)
+
+Usuário admin: 
+contato.andersonfernandessilva@gmail.com
+Senha: 
+Hobbit@20x26x12#
+
+Usuário membro:
+anderson.fernandes.afs@gmail.com
+Senha: 
+Profiterolios@123
+
+URL do projeto: 
+https://qzntnnwhxeisdlolcwrg.supabase.co
+
+Chave publishable: 
+sb_publishable_Y_RURoZjV0-oqL2mEtFw2g_pTgw0Sux
+
